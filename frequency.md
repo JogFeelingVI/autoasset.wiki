@@ -1,1 +1,54 @@
-- [x] hello word~
+# Frequency for R
+- [x] 02 Count  9 ■■■■■■■■■
+- [x] 17 Count  8 ■■■■■■■■
+- [x] 26 Count  8 ■■■■■■■■
+- [x] 33 Count  8 ■■■■■■■■
+- [x] 24 Count  8 ■■■■■■■■
+- [x] 14 Count  8 ■■■■■■■■
+- [x] 23 Count  8 ■■■■■■■■
+- [x] 09 Count  8 ■■■■■■■■
+- [x] 27 Count  7 ■■■■■■■
+- [x] 30 Count  7 ■■■■■■■
+- [x] 08 Count  7 ■■■■■■■
+- [x] 03 Count  7 ■■■■■■■
+- [x] 06 Count  6 ■■■■■■
+- [x] 10 Count  6 ■■■■■■
+- [x] 05 Count  6 ■■■■■■
+- [x] 20 Count  6 ■■■■■■
+- [x] 07 Count  6 ■■■■■■
+- [x] 28 Count  6 ■■■■■■
+- [x] 31 Count  6 ■■■■■■
+- [x] 13 Count  5 ■■■■■
+- [x] 22 Count  5 ■■■■■
+- [x] 12 Count  5 ■■■■■
+- [x] 32 Count  4 ■■■■
+- [x] 15 Count  4 ■■■■
+- [x] 29 Count  4 ■■■■
+- [x] 04 Count  3 ■■■
+- [x] 01 Count  3 ■■■
+- [x] 25 Count  3 ■■■
+- [x] 19 Count  3 ■■■
+- [x] 18 Count  2 ■■
+- [x] 16 Count  2 ■■
+- [x] 21 Count  1 ■
+- [x] 11 Count  1 ■
+***
+* Last Modified _`2023-05-26 15:10:21.207918`_# Frequency for B
+- [x] 06 Count  5 ■■■■■
+- [x] 08 Count  4 ■■■■
+- [x] 05 Count  3 ■■■
+- [x] 03 Count  2 ■■
+- [x] 12 Count  2 ■■
+- [x] 15 Count  2 ■■
+- [x] 10 Count  2 ■■
+- [x] 09 Count  2 ■■
+- [x] 11 Count  1 ■
+- [x] 13 Count  1 ■
+- [x] 14 Count  1 ■
+- [x] 02 Count  1 ■
+- [x] 07 Count  1 ■
+- [x] 04 Count  1 ■
+- [x] 16 Count  1 ■
+- [x] 01 Count  1 ■
+***
+* Last Modified _`2023-05-26 15:10:21.207985`_
