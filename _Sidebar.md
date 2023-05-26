@@ -1,3 +1,3 @@
-- Wx@lifelse
+- Wechat@lifelse
 - [Telegram](https://t.me/+92JkxMqZMZwxYWE1)
 - lifelse#outlook.com
