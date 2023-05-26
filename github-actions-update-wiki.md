@@ -1,5 +1,4 @@
-# github actions update wiki
-### GitHub Actions can be used to update a GitHub wiki automatically. Here's a step-by-step guide on how to set up a GitHub Action to update your wiki:
+## GitHub Actions can be used to update a GitHub wiki automatically. Here's a step-by-step guide on how to set up a GitHub Action to update your wiki:
 
 1. Create a new repository or use an existing one.
 2. Create a `.github` folder in the root of your repository if it does not already exist.
